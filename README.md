@@ -7,8 +7,8 @@
 - **ФИО:** Впиши своё ФИО
 - **Группа:** Впиши свою группу
 - **Тема проекта:** 4. Онлайн-кинотеатр (`KinoSpace`)
-- **Репозиторий GitHub:** https://github.com/ВАШ_ЛОГИН/my-project
-- **Ссылка на сайт (Vercel):** https://твой-проект.vercel.app
+- **Репозиторий GitHub:** (https://github.com/zoomart132-cell/salavatproject.git)
+- **Ссылка на сайт (Vercel):** https://salavatproject.vercel.app
 
 ## Структура проекта
 
