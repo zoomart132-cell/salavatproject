@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Личный кабинет — KinoSpace</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎬</text></svg>">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="min-h-screen flex flex-col bg-slate-950 text-slate-50 overflow-x-hidden">
+
+  <header class="site-header border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-2 text-xl font-extrabold text-white">
+        <span class="text-rose-500">🎬</span> KinoSpace
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300">
+        <a href="index.html" class="hover:text-rose-400 transition">Главная</a>
+        <a href="catalog.html" class="hover:text-rose-400 transition">Каталог</a>
+        <a href="dashboard.html" class="text-white">Личный кабинет</a>
+      </nav>
+      <a href="index.html" class="px-4 py-2 text-sm bg-slate-800 hover:bg-slate-700 text-white rounded-lg transition">Выйти</a>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-8 hero-animate">
+    <section>
+      <h1 class="text-2xl sm:text-3xl font-bold text-white">Личный кабинет</h1>
+      <p class="text-slate-400 mt-1">Добро пожаловать! Управляйте подпиской и избранным.</p>
+    </section>
+
+    <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+        <p class="text-sm text-slate-400">Текущий тариф</p>
+        <p class="text-2xl font-bold text-white mt-2">Premium 4K</p>
+        <p class="text-xs text-emerald-400 mt-2">● Активен до 21.01.2027</p>
+      </div>
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+        <p class="text-sm text-slate-400">Просмотрено фильмов</p>
+        <p class="text-2xl font-bold text-white mt-2">24</p>
+        <p class="text-xs text-slate-400 mt-2">За последний месяц: 5</p>
+      </div>
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+        <p class="text-sm text-slate-400">В избранном</p>
+        <p class="text-2xl font-bold text-white mt-2">8</p>
+        <p class="text-xs text-rose-400 mt-2"><a href="catalog.html" class="hover:underline">Добавить ещё →</a></p>
+      </div>
+    </section>
+
+    <section class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+      <h2 class="text-xl font-bold text-white mb-4">Продолжить просмотр</h2>
+      <div class="space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-4 bg-slate-800/60 rounded-xl">
+          <div>
+            <h3 class="font-semibold text-white">Горизонт событий</h3>
+            <p class="text-sm text-slate-400">Остановились на 1 ч 12 мин</p>
+          </div>
+          <span class="inline-block px-4 py-2 bg-rose-600 text-white text-sm font-semibold rounded-lg text-center">Смотреть далее</span>
+        </div>
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-4 bg-slate-800/60 rounded-xl">
+          <div>
+            <h3 class="font-semibold text-white">Тени мегаполиса</h3>
+            <p class="text-sm text-slate-400">Остановились на 0 ч 35 мин</p>
+          </div>
+          <span class="inline-block px-4 py-2 bg-rose-600 text-white text-sm font-semibold rounded-lg text-center">Смотреть далее</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-800 bg-slate-950 py-6 text-center text-sm text-slate-400">
+    © 2026 KinoSpace
+  </footer>
+
+</body>
+</html>
